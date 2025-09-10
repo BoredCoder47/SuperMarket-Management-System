@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Apple",
+    "price": 120,
+    "quantity": 50,
+    "category": "Fruits"
+  },
+  {
+    "id": 2,
+    "name": "Banana",
+    "price": 40,
+    "quantity": 100,
+    "category": "Fruits"
+  },
+  {
+    "id": 3,
+    "name": "Milk",
+    "price": 55,
+    "quantity": 25,
+    "category": "Dairy"
+  },
+  {
+    "id": 4,
+    "name": "Cheese",
+    "price": 250,
+    "quantity": 10,
+    "category": "Dairy"
+  },
+  {
+    "id": 5,
+    "name": "Bread",
+    "price": 35,
+    "quantity": 15,
+    "category": "Bakery"
+  },
+  {
+    "id": 6,
+    "name": "Tomato",
+    "price": 60,
+    "quantity": 30,
+    "category": "Vegetables"
+  },
+  {
+    "id": 7,
+    "name": "Potato",
+    "price": 45,
+    "quantity": 80,
+    "category": "Vegetables"
+  },
+  {
+    "id": 8,
+    "name": "Eggs",
+    "price": 6,
+    "quantity": 200,
+    "category": "Poultry"
+  },
+  {
+    "id": 9,
+    "name": "Butter",
+    "price": 180,
+    "quantity": 5,
+    "category": "Dairy"
+  },
+  {
+    "id": 10,
+    "name": "Orange Juice",
+    "price": 150,
+    "quantity": 12,
+    "category": "Beverages"
+  }
+]
